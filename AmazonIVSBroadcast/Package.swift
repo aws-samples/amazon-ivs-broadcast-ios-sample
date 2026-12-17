@@ -20,13 +20,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AmazonIVSBroadcast",
-            url: "https://broadcast.live-video.net/1.49.0/AmazonIVSBroadcast.xcframework.zip",
-            checksum: "6dc36093521437a51a80ca1ed6c40127502bae26aeb68047b2b53e9aa36c04ad"
+            url: "https://broadcast.live-video.net/1.50.0/AmazonIVSBroadcast.xcframework.zip",
+            checksum: "6e6a534590079b9dc1fec485625dd97d120eb6a5b23bf642e35ec42b97e20c7e"
         ),
         .binaryTarget(
             name: "AmazonIVSBroadcastStages",
-            url: "https://broadcast.live-video.net/1.49.0/AmazonIVSBroadcast-Stages.xcframework.zip",
-            checksum: "c2f519de3075f905e6712a142e1d25d1925344aea4d2ce91f9eadb3b15396a30"
+            url: "https://broadcast.live-video.net/1.50.0/AmazonIVSBroadcast-Stages.xcframework.zip",
+            checksum: "601c4e8a59dcb27e8e3a4724e2934fe06a128e6311455bbc57dc05c4cfbd1fe2"
         )
     ]
 )
